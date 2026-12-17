@@ -171,6 +171,10 @@ function getSongData(game) {
         json = './data/waccaSongData.json';
         plusDiff = 0.7;
     }
+    else if(game == "Ongeki") {
+        json = './data/ongekiSongData.json';
+        plusDiff = 0.6
+    }
 
     fetch(json)
     .then(response => {
