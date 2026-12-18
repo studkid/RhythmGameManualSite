@@ -19,6 +19,7 @@ let songData = null
 let lastSort = 0;
 let plusDiff = 0.5;
 let showIntLevel = false;
+let translation = {};
 
 const connectionOptions = {
     items: itemsHandlingFlags.all,
@@ -171,7 +172,7 @@ function getSongData(game) {
         json = './data/waccaSongData.json';
         plusDiff = 0.7;
     }
-    else if(game == "Ongeki") {
+    else if(game == "ONGEKI") {
         json = './data/ongekiSongData.json';
         plusDiff = 0.6
     }
